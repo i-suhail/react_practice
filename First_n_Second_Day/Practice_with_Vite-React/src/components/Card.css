@@ -1,0 +1,24 @@
+.main-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 350px;
+    width: 280px;
+    background-color: #fe9696;
+    padding: 8px;
+}
+
+.heading {
+    font-size: 24px;
+    color: #456678;
+    font-weight: bolder;
+}
+
+.pic{
+    width: 100%;
+}
+
+.content {
+    color: #a52a2a;
+    font-size: 20px;
+}
