@@ -1,0 +1,14 @@
+body{
+  background-color: #262071;
+  color: #fff;
+}
+
+.main{
+  margin: auto;
+}
+
+.box {
+  background-color: red;
+  height: 250px;
+  width: 380px;
+}

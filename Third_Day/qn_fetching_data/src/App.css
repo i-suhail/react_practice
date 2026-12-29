@@ -1,0 +1,9 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+.CARD-GRIDS{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}

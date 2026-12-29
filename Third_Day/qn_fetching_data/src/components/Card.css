@@ -1,0 +1,32 @@
+.container{
+    height: 300px;
+    width: 80%;
+    background-color: #ff9898;
+    border: 1px solid red;
+    margin: 2px;
+}
+
+.top, .middle, .bottom{
+    width: 98%;
+    display: flex;
+    margin: 2px;
+    border: 1px solid #fff;
+}
+
+.top .uid, .id{
+    width: 50%;
+}
+
+.top .uid, .uid-items, .id, .id-items, .title, .title-items, .head{
+    border: 1px dashed green;
+}
+.head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+.middle,.bottom{
+    flex-direction: column;
+}
